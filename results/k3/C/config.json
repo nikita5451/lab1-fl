@@ -1,0 +1,24 @@
+{
+  "approach": "central",
+  "batch": 16,
+  "data": "k3",
+  "data_bytes_by_node": [
+    9900,
+    29140,
+    29400,
+    25110
+  ],
+  "epochs": 30,
+  "init_crc": "f8692cac",
+  "lr": 0.3,
+  "model_bytes": 4840,
+  "n_train": 1152,
+  "n_train_by_node": [
+    122,
+    359,
+    362,
+    309
+  ],
+  "seed": 1,
+  "test_sha256": "b1aa81e202c49cc3952996ec9a26a62dcedf7c3347fc7ed65bd2a9351ebac232"
+}

@@ -1,0 +1,14 @@
+{
+  "approach": "local",
+  "batch": 16,
+  "data": "k3",
+  "epochs": 3,
+  "init_crc": "f8692cac",
+  "lr": 0.3,
+  "n_total": 386,
+  "n_train": 309,
+  "node": 3,
+  "rounds": 10,
+  "seed": 1,
+  "test_sha256": "b1aa81e202c49cc3952996ec9a26a62dcedf7c3347fc7ed65bd2a9351ebac232"
+}

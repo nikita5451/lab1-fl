@@ -1,0 +1,8 @@
+{
+  "fits": 30,
+  "setw": 30,
+  "getw": 30,
+  "evals": 30,
+  "w_rx_bytes": 145200,
+  "w_tx_bytes": 145200
+}

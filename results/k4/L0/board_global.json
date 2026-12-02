@@ -1,0 +1,21 @@
+{
+  "weights": "../results/lab3/k4/L0/final_weights.bin",
+  "device_n": 384,
+  "roundtrip_identical": true,
+  "crc": "377b130a",
+  "device_eval_local_val_acc": 0.947368,
+  "device_eval_local_val_loss": 0.12724,
+  "test_acc_of_device_weights": 0.5153203342618384,
+  "test_class_acc_of_device_weights": [
+    0.7777777777777778,
+    0.0,
+    0.9714285714285714,
+    0.972972972972973,
+    0.0,
+    0.0,
+    0.0,
+    0.7222222222222222,
+    0.9142857142857143,
+    0.8055555555555556
+  ]
+}

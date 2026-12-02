@@ -1,0 +1,298 @@
+PATH="/home/nik/Desktop/Subjects/Fed_learn/Lab3/.venv/bin:$PATH" flwr run host lab2 --stream --run-config "repo-root='/home/nik/Desktop/Subjects/Fed_learn/Lab3' results-dir='results/lab3/k2/L0' num-rounds=10 local-epochs=3 min-nodes=1 round-delay=0.0"
+Flower App configuration warnings in '/home/nik/Desktop/Subjects/Fed_learn/Lab3/host/pyproject.toml':
+- Recommended property "license" missing in [project]
+Using SuperLink: lab2 (127.0.0.1:8000)
+Successfully started run 537113868340187417
+[92mINFO [0m:      Starting logstream for run_id `537113868340187417`
+[92mINFO [0m:      Start `flwr-serverapp` process
+[93mWARNING [0m:   Skipping `flwr` dependency from app requirements to avoid replacing the running Flower installation.
+[92mINFO [0m:      Created env for run in: /home/nik/.flwr/runtime-envs/537113868340187417
+[92mINFO [0m:      Installing application dependencies...
+[92mINFO [0m:      uv sync took 0.4 seconds.
+[92mINFO [0m:      Installed: [alembic==1.20.1, annotated-doc==0.0.7, annotated-types==0.8.0, anyio==4.16.0, attrs==26.1.0, certifi==2026.10.23, cffi==2.1.1, charset-normalizer==3.5.2, click==8.5.1, cryptography==50.0.2, fastapi==0.138.2, filelock==4.2.12, greenlet==3.5.6, grpcio==1.85.3, h11==0.16.0, httpcore==1.0.9, httptools==0.9.0, httpx==0.28.1, idna==3.20, iterators==0.0.2, jsonschema-specifications==2025.9.1, jsonschema==4.26.0, mako==1.4.3, markdown-it-py==4.3.0, markupsafe==3.0.4, mdurl==0.1.2, msgpack==1.2.4, numpy==2.2.6, packaging==25.0, pathspec==1.1.1, prompt-toolkit==3.0.53, protobuf==6.33.6, pycparser==3.12, pycryptodome==3.24.1, pydantic-core==2.50.5, pydantic==2.14.4, pygments==2.21.0, pyserial==3.5, python-dotenv==1.2.4, pyyaml==6.0.3, ray==2.55.1, referencing==0.37.0, requests==2.34.2, rich==14.3.4, rpds-py==2026.9.1, shellingham==1.5.4, sqlalchemy==2.1.9, starlette==1.3.1, tomli-w==1.2.0, tomli==2.5.0, typer==0.20.1, typing-extensions==4.16.0, typing-inspection==0.4.5, urllib3==2.8.0, uv==0.13.9, uvicorn==0.49.0, uvloop==0.23.0, watchfiles==1.3.0, wcwidth==0.9.4, websockets==17.4]
+[92mINFO [0m:      App dependencies installed successfully via uv sync.
+[93mWARNING [0m:   fraction_evaluate is set to 0.0. Federated evaluation will be skipped.
+[92mINFO [0m:      Starting DeterministicFedAvg strategy:
+[92mINFO [0m:      	├── Number of rounds: 10
+[92mINFO [0m:      	├── ArrayRecord (0.01 MB)
+[92mINFO [0m:      	├── ConfigRecord (train): (empty!)
+[92mINFO [0m:      	├── ConfigRecord (evaluate): (empty!)
+[92mINFO [0m:      	├──> Sampling:
+[92mINFO [0m:      	│	├──Fraction: train (1.00) | evaluate ( 0.00)
+[92mINFO [0m:      	│	├──Minimum nodes: train (1) | evaluate (0)
+[92mINFO [0m:      	│	└──Minimum available nodes: 1
+[92mINFO [0m:      	└──> Keys in records:
+[92mINFO [0m:      		├── Weighted by: 'num-examples'
+[92mINFO [0m:      		├── ArrayRecord key: 'arrays'
+[92mINFO [0m:      		└── ConfigRecord key: 'config'
+[92mINFO [0m:      
+[92mINFO [0m:      раунд 0: точність 0.0529, по класах 0:0.00 1:0.00 2:0.00 3:0.41 4:0.11 5:0.00 6:0.00 7:0.00 8:0.00 9:0.00
+[92mINFO [0m:      Initial global evaluation results: {'accuracy': 0.052924791086350974, 'loss': 2.426990032196045, 'acc-class-0': 0.0, 'acc-class-1': 0.0, 'acc-class-2': 0.0, 'acc-class-3': 0.40540540540540543, 'acc-class-4': 0.1111111111111111, 'acc-class-5': 0.0, 'acc-class-6': 0.0, 'acc-class-7': 0.0, 'acc-class-8': 0.0, 'acc-class-9': 0.0}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 1/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.816265, 'val_acc': 0.86747, 'dw': 4.958737215070588}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 1: точність 0.6546, по класах 0:0.94 1:0.94 2:0.00 3:0.08 4:0.86 5:0.97 6:0.89 7:1.00 8:0.00 9:0.83
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.6545961002785515, 'loss': 1.2029023170471191, 'acc-class-0': 0.9444444444444444, 'acc-class-1': 0.9444444444444444, 'acc-class-2': 0.0, 'acc-class-3': 0.08108108108108109, 'acc-class-4': 0.8611111111111112, 'acc-class-5': 0.9722222222222222, 'acc-class-6': 0.8888888888888888, 'acc-class-7': 1.0, 'acc-class-8': 0.0, 'acc-class-9': 0.8333333333333334}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 2/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.912651, 'val_acc': 0.927711, 'dw': 2.019966334333368}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 2: точність 0.7326, по класах 0:0.92 1:0.97 2:0.00 3:0.59 4:0.92 5:0.97 6:1.00 7:0.97 8:0.09 9:0.86
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.7325905292479109, 'loss': 0.8789361715316772, 'acc-class-0': 0.9166666666666666, 'acc-class-1': 0.9722222222222222, 'acc-class-2': 0.0, 'acc-class-3': 0.5945945945945946, 'acc-class-4': 0.9166666666666666, 'acc-class-5': 0.9722222222222222, 'acc-class-6': 1.0, 'acc-class-7': 0.9722222222222222, 'acc-class-8': 0.08571428571428572, 'acc-class-9': 0.8611111111111112}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 3/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.933735, 'val_acc': 0.903614, 'dw': 1.3933859400840967}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 3: точність 0.7437, по класах 0:0.86 1:0.97 2:0.00 3:0.86 4:0.94 5:0.92 6:1.00 7:0.86 8:0.23 9:0.75
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.7437325905292479, 'loss': 0.8818501234054565, 'acc-class-0': 0.8611111111111112, 'acc-class-1': 0.9722222222222222, 'acc-class-2': 0.0, 'acc-class-3': 0.8648648648648649, 'acc-class-4': 0.9444444444444444, 'acc-class-5': 0.9166666666666666, 'acc-class-6': 1.0, 'acc-class-7': 0.8611111111111112, 'acc-class-8': 0.22857142857142856, 'acc-class-9': 0.75}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 4/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.954819, 'val_acc': 0.975904, 'dw': 1.1508169461987323}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 4: точність 0.7911, по класах 0:0.92 1:0.94 2:0.00 3:0.65 4:0.92 5:0.86 6:1.00 7:0.89 8:0.80 9:0.92
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.7910863509749304, 'loss': 0.7235729694366455, 'acc-class-0': 0.9166666666666666, 'acc-class-1': 0.9444444444444444, 'acc-class-2': 0.0, 'acc-class-3': 0.6486486486486487, 'acc-class-4': 0.9166666666666666, 'acc-class-5': 0.8611111111111112, 'acc-class-6': 1.0, 'acc-class-7': 0.8888888888888888, 'acc-class-8': 0.8, 'acc-class-9': 0.9166666666666666}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 5/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.972892, 'val_acc': 0.963855, 'dw': 0.9189490547266134}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 5: точність 0.8022, по класах 0:0.94 1:0.97 2:0.00 3:0.78 4:0.92 5:0.94 6:1.00 7:0.94 8:0.66 9:0.83
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.8022284122562674, 'loss': 0.5662660002708435, 'acc-class-0': 0.9444444444444444, 'acc-class-1': 0.9722222222222222, 'acc-class-2': 0.0, 'acc-class-3': 0.7837837837837838, 'acc-class-4': 0.9166666666666666, 'acc-class-5': 0.9444444444444444, 'acc-class-6': 1.0, 'acc-class-7': 0.9444444444444444, 'acc-class-8': 0.6571428571428571, 'acc-class-9': 0.8333333333333334}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 6/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.987952, 'val_acc': 0.963855, 'dw': 0.7278839794641481}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 6: точність 0.8078, по класах 0:0.92 1:0.94 2:0.00 3:0.76 4:0.92 5:0.94 6:1.00 7:0.92 8:0.80 9:0.86
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.807799442896936, 'loss': 0.5785064101219177, 'acc-class-0': 0.9166666666666666, 'acc-class-1': 0.9444444444444444, 'acc-class-2': 0.0, 'acc-class-3': 0.7567567567567568, 'acc-class-4': 0.9166666666666666, 'acc-class-5': 0.9444444444444444, 'acc-class-6': 1.0, 'acc-class-7': 0.9166666666666666, 'acc-class-8': 0.8, 'acc-class-9': 0.8611111111111112}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 7/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.990964, 'val_acc': 0.975904, 'dw': 0.5673431063126441}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 7: точність 0.8162, по класах 0:0.92 1:1.00 2:0.00 3:0.81 4:0.92 5:0.94 6:1.00 7:0.92 8:0.69 9:0.94
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.8161559888579387, 'loss': 0.6162478923797607, 'acc-class-0': 0.9166666666666666, 'acc-class-1': 1.0, 'acc-class-2': 0.0, 'acc-class-3': 0.8108108108108109, 'acc-class-4': 0.9166666666666666, 'acc-class-5': 0.9444444444444444, 'acc-class-6': 1.0, 'acc-class-7': 0.9166666666666666, 'acc-class-8': 0.6857142857142857, 'acc-class-9': 0.9444444444444444}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 8/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.990964, 'val_acc': 0.975904, 'dw': 0.49762212274722606}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 8: точність 0.8357, по класах 0:0.94 1:0.97 2:0.11 3:0.76 4:0.92 5:0.94 6:1.00 7:0.92 8:0.83 9:0.94
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.8356545961002786, 'loss': 0.4944356083869934, 'acc-class-0': 0.9444444444444444, 'acc-class-1': 0.9722222222222222, 'acc-class-2': 0.11428571428571428, 'acc-class-3': 0.7567567567567568, 'acc-class-4': 0.9166666666666666, 'acc-class-5': 0.9444444444444444, 'acc-class-6': 1.0, 'acc-class-7': 0.9166666666666666, 'acc-class-8': 0.8285714285714286, 'acc-class-9': 0.9444444444444444}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 9/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 0.996988, 'val_acc': 0.975904, 'dw': 0.41974548680049173}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 9: точність 0.8245, по класах 0:0.94 1:1.00 2:0.09 3:0.76 4:0.92 5:0.94 6:0.97 7:0.92 8:0.74 9:0.94
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.8245125348189415, 'loss': 0.542711079120636, 'acc-class-0': 0.9444444444444444, 'acc-class-1': 1.0, 'acc-class-2': 0.08571428571428572, 'acc-class-3': 0.7567567567567568, 'acc-class-4': 0.9166666666666666, 'acc-class-5': 0.9444444444444444, 'acc-class-6': 0.9722222222222222, 'acc-class-7': 0.9166666666666666, 'acc-class-8': 0.7428571428571429, 'acc-class-9': 0.9444444444444444}
+[92mINFO [0m:      
+[92mINFO [0m:      [ROUND 10/10]
+[92mINFO [0m:      configure_train: Sampled 1 nodes (out of 1)
+[92mINFO [0m:      aggregate_train: Received 1 results and 0 failures
+[92mINFO [0m:      	└──> Aggregated MetricRecord: {'partition-id': 0.0, 'train_acc': 1.0, 'val_acc': 0.975904, 'dw': 0.37787315943313987}
+[92mINFO [0m:      Global evaluation
+[92mINFO [0m:      раунд 10: точність 0.8384, по класах 0:0.94 1:0.97 2:0.23 3:0.78 4:0.92 5:0.94 6:1.00 7:0.92 8:0.66 9:1.00
+[92mINFO [0m:      	└──> MetricRecord: {'accuracy': 0.8384401114206128, 'loss': 0.5235498547554016, 'acc-class-0': 0.9444444444444444, 'acc-class-1': 0.9722222222222222, 'acc-class-2': 0.22857142857142856, 'acc-class-3': 0.7837837837837838, 'acc-class-4': 0.9166666666666666, 'acc-class-5': 0.9444444444444444, 'acc-class-6': 1.0, 'acc-class-7': 0.9166666666666666, 'acc-class-8': 0.6571428571428571, 'acc-class-9': 1.0}
+[92mINFO [0m:      
+[92mINFO [0m:      Strategy execution finished in 101.65s
+[92mINFO [0m:      
+[92mINFO [0m:      Final results:
+[92mINFO [0m:      
+[92mINFO [0m:      	Global Arrays:
+[92mINFO [0m:      		ArrayRecord (0.005 MB)
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Train Metrics:
+[92mINFO [0m:      	{ 1: { 'dw': '4.9587e+00',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '8.1627e-01',
+[92mINFO [0m:      	       'val_acc': '8.6747e-01'},
+[92mINFO [0m:      	  2: { 'dw': '2.0200e+00',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '9.1265e-01',
+[92mINFO [0m:      	       'val_acc': '9.2771e-01'},
+[92mINFO [0m:      	  3: { 'dw': '1.3934e+00',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '9.3373e-01',
+[92mINFO [0m:      	       'val_acc': '9.0361e-01'},
+[92mINFO [0m:      	  4: { 'dw': '1.1508e+00',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '9.5482e-01',
+[92mINFO [0m:      	       'val_acc': '9.7590e-01'},
+[92mINFO [0m:      	  5: { 'dw': '9.1895e-01',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '9.7289e-01',
+[92mINFO [0m:      	       'val_acc': '9.6386e-01'},
+[92mINFO [0m:      	  6: { 'dw': '7.2788e-01',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '9.8795e-01',
+[92mINFO [0m:      	       'val_acc': '9.6386e-01'},
+[92mINFO [0m:      	  7: { 'dw': '5.6734e-01',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '9.9096e-01',
+[92mINFO [0m:      	       'val_acc': '9.7590e-01'},
+[92mINFO [0m:      	  8: { 'dw': '4.9762e-01',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '9.9096e-01',
+[92mINFO [0m:      	       'val_acc': '9.7590e-01'},
+[92mINFO [0m:      	  9: { 'dw': '4.1975e-01',
+[92mINFO [0m:      	       'partition-id': '0.0000e+00',
+[92mINFO [0m:      	       'train_acc': '9.9699e-01',
+[92mINFO [0m:      	       'val_acc': '9.7590e-01'},
+[92mINFO [0m:      	  10: { 'dw': '3.7787e-01',
+[92mINFO [0m:      	        'partition-id': '0.0000e+00',
+[92mINFO [0m:      	        'train_acc': '1.0000e+00',
+[92mINFO [0m:      	        'val_acc': '9.7590e-01'}}
+[92mINFO [0m:      	
+[92mINFO [0m:      	Aggregated ClientApp-side Evaluate Metrics:
+[92mINFO [0m:      	{}
+[92mINFO [0m:      	
+[92mINFO [0m:      	ServerApp-side Evaluate Metrics:
+[92mINFO [0m:      	{ 0: { 'acc-class-0': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-1': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-2': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-3': '4.0541e-01',
+[92mINFO [0m:      	       'acc-class-4': '1.1111e-01',
+[92mINFO [0m:      	       'acc-class-5': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-6': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-7': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-8': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-9': '0.0000e+00',
+[92mINFO [0m:      	       'accuracy': '5.2925e-02',
+[92mINFO [0m:      	       'loss': '2.4270e+00'},
+[92mINFO [0m:      	  1: { 'acc-class-0': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-1': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-2': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-3': '8.1081e-02',
+[92mINFO [0m:      	       'acc-class-4': '8.6111e-01',
+[92mINFO [0m:      	       'acc-class-5': '9.7222e-01',
+[92mINFO [0m:      	       'acc-class-6': '8.8889e-01',
+[92mINFO [0m:      	       'acc-class-7': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-8': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-9': '8.3333e-01',
+[92mINFO [0m:      	       'accuracy': '6.5460e-01',
+[92mINFO [0m:      	       'loss': '1.2029e+00'},
+[92mINFO [0m:      	  2: { 'acc-class-0': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-1': '9.7222e-01',
+[92mINFO [0m:      	       'acc-class-2': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-3': '5.9459e-01',
+[92mINFO [0m:      	       'acc-class-4': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-5': '9.7222e-01',
+[92mINFO [0m:      	       'acc-class-6': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-7': '9.7222e-01',
+[92mINFO [0m:      	       'acc-class-8': '8.5714e-02',
+[92mINFO [0m:      	       'acc-class-9': '8.6111e-01',
+[92mINFO [0m:      	       'accuracy': '7.3259e-01',
+[92mINFO [0m:      	       'loss': '8.7894e-01'},
+[92mINFO [0m:      	  3: { 'acc-class-0': '8.6111e-01',
+[92mINFO [0m:      	       'acc-class-1': '9.7222e-01',
+[92mINFO [0m:      	       'acc-class-2': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-3': '8.6486e-01',
+[92mINFO [0m:      	       'acc-class-4': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-5': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-6': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-7': '8.6111e-01',
+[92mINFO [0m:      	       'acc-class-8': '2.2857e-01',
+[92mINFO [0m:      	       'acc-class-9': '7.5000e-01',
+[92mINFO [0m:      	       'accuracy': '7.4373e-01',
+[92mINFO [0m:      	       'loss': '8.8185e-01'},
+[92mINFO [0m:      	  4: { 'acc-class-0': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-1': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-2': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-3': '6.4865e-01',
+[92mINFO [0m:      	       'acc-class-4': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-5': '8.6111e-01',
+[92mINFO [0m:      	       'acc-class-6': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-7': '8.8889e-01',
+[92mINFO [0m:      	       'acc-class-8': '8.0000e-01',
+[92mINFO [0m:      	       'acc-class-9': '9.1667e-01',
+[92mINFO [0m:      	       'accuracy': '7.9109e-01',
+[92mINFO [0m:      	       'loss': '7.2357e-01'},
+[92mINFO [0m:      	  5: { 'acc-class-0': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-1': '9.7222e-01',
+[92mINFO [0m:      	       'acc-class-2': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-3': '7.8378e-01',
+[92mINFO [0m:      	       'acc-class-4': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-5': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-6': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-7': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-8': '6.5714e-01',
+[92mINFO [0m:      	       'acc-class-9': '8.3333e-01',
+[92mINFO [0m:      	       'accuracy': '8.0223e-01',
+[92mINFO [0m:      	       'loss': '5.6627e-01'},
+[92mINFO [0m:      	  6: { 'acc-class-0': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-1': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-2': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-3': '7.5676e-01',
+[92mINFO [0m:      	       'acc-class-4': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-5': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-6': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-7': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-8': '8.0000e-01',
+[92mINFO [0m:      	       'acc-class-9': '8.6111e-01',
+[92mINFO [0m:      	       'accuracy': '8.0780e-01',
+[92mINFO [0m:      	       'loss': '5.7851e-01'},
+[92mINFO [0m:      	  7: { 'acc-class-0': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-1': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-2': '0.0000e+00',
+[92mINFO [0m:      	       'acc-class-3': '8.1081e-01',
+[92mINFO [0m:      	       'acc-class-4': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-5': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-6': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-7': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-8': '6.8571e-01',
+[92mINFO [0m:      	       'acc-class-9': '9.4444e-01',
+[92mINFO [0m:      	       'accuracy': '8.1616e-01',
+[92mINFO [0m:      	       'loss': '6.1625e-01'},
+[92mINFO [0m:      	  8: { 'acc-class-0': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-1': '9.7222e-01',
+[92mINFO [0m:      	       'acc-class-2': '1.1429e-01',
+[92mINFO [0m:      	       'acc-class-3': '7.5676e-01',
+[92mINFO [0m:      	       'acc-class-4': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-5': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-6': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-7': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-8': '8.2857e-01',
+[92mINFO [0m:      	       'acc-class-9': '9.4444e-01',
+[92mINFO [0m:      	       'accuracy': '8.3565e-01',
+[92mINFO [0m:      	       'loss': '4.9444e-01'},
+[92mINFO [0m:      	  9: { 'acc-class-0': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-1': '1.0000e+00',
+[92mINFO [0m:      	       'acc-class-2': '8.5714e-02',
+[92mINFO [0m:      	       'acc-class-3': '7.5676e-01',
+[92mINFO [0m:      	       'acc-class-4': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-5': '9.4444e-01',
+[92mINFO [0m:      	       'acc-class-6': '9.7222e-01',
+[92mINFO [0m:      	       'acc-class-7': '9.1667e-01',
+[92mINFO [0m:      	       'acc-class-8': '7.4286e-01',
+[92mINFO [0m:      	       'acc-class-9': '9.4444e-01',
+[92mINFO [0m:      	       'accuracy': '8.2451e-01',
+[92mINFO [0m:      	       'loss': '5.4271e-01'},
+[92mINFO [0m:      	  10: { 'acc-class-0': '9.4444e-01',
+[92mINFO [0m:      	        'acc-class-1': '9.7222e-01',
+[92mINFO [0m:      	        'acc-class-2': '2.2857e-01',
+[92mINFO [0m:      	        'acc-class-3': '7.8378e-01',
+[92mINFO [0m:      	        'acc-class-4': '9.1667e-01',
+[92mINFO [0m:      	        'acc-class-5': '9.4444e-01',
+[92mINFO [0m:      	        'acc-class-6': '1.0000e+00',
+[92mINFO [0m:      	        'acc-class-7': '9.1667e-01',
+[92mINFO [0m:      	        'acc-class-8': '6.5714e-01',
+[92mINFO [0m:      	        'acc-class-9': '1.0000e+00',
+[92mINFO [0m:      	        'accuracy': '8.3844e-01',
+[92mINFO [0m:      	        'loss': '5.2355e-01'}}
+[92mINFO [0m:      
+[92mINFO [0m:      

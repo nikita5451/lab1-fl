@@ -1,0 +1,21 @@
+{
+  "weights": "../results/lab3/video/F/final_weights.bin",
+  "device_n": 384,
+  "roundtrip_identical": true,
+  "crc": "29efcaeb",
+  "device_eval_local_val_acc": 0.815789,
+  "device_eval_local_val_loss": 0.413378,
+  "test_acc_of_device_weights": 0.9108635097493036,
+  "test_class_acc_of_device_weights": [
+    0.9722222222222222,
+    0.8888888888888888,
+    0.9714285714285714,
+    0.972972972972973,
+    0.9166666666666666,
+    0.9444444444444444,
+    1.0,
+    0.9722222222222222,
+    0.6285714285714286,
+    0.8333333333333334
+  ]
+}
